@@ -37,7 +37,7 @@
     // ---- Turnstile
     function mountTS() {
       var box = form.querySelector('.ts-box'); if (!box || !CFG.turnstileSiteKey) return;
-      function go() { widget = window.turnstile.render(box, { sitekey: CFG.turnstileSiteKey, callback: function (t) { token = t; }, 'expired-callback': function () { token = ''; }, 'error-callback': function () { token = ''; } }); }
+      function go() { widget = window.turnstile.render(box, { theme: document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', sitekey: CFG.turnstileSiteKey, callback: function (t) { token = t; }, 'expired-callback': function () { token = ''; }, 'error-callback': function () { token = ''; } }); }
       if (window.turnstile) return go();
       var s = el('script'); s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; s.async = true; s.onload = go; document.head.appendChild(s);
     }
