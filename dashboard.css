@@ -29,3 +29,65 @@ tr.row{cursor:pointer}tr.row:hover{background:#f0f4f9}
 .best{outline:2px solid var(--green);border-radius:4px}.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:80;max-width:92vw}.toast.on{opacity:1}.toast.bad{background:var(--red)}
 
 .linkbtn{background:none;border:0;color:var(--port);text-decoration:underline;cursor:pointer;padding:4px;font-size:.9rem}.ok{color:var(--green);font-weight:600}
+
+/* Phone / installed-app screens: keep content clear of notches and the home bar */
+.top{padding-top:env(safe-area-inset-top);height:calc(52px + env(safe-area-inset-top))}
+.side{top:calc(52px + env(safe-area-inset-top));padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.main{padding-top:calc(68px + env(safe-area-inset-top));padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.dbar{padding-top:calc(8px + env(safe-area-inset-top))}
+.toast{bottom:calc(20px + env(safe-area-inset-bottom))}
+@media(max-width:420px){.bar .btn,.acts .btn{min-height:44px}}
+
+/* === Theme A1: lighter and airier (matches the website) === */
+:root{--gold:#D9A441}
+.btn,.btn.sm{border-radius:999px}.btn.gold{box-shadow:0 4px 14px rgba(217,164,65,.35)}
+.panel,.stat,.lcard{border-radius:14px}.panel{border:1px solid #E6ECF3;box-shadow:0 2px 8px rgba(20,45,76,.05)}
+.top{box-shadow:0 6px 22px rgba(20,45,76,.14)}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;cursor:pointer;padding:0;flex:none;margin-right:6px}
+.theme-toggle:hover{background:rgba(255,255,255,.12)}.theme-toggle:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun{display:none}html[data-theme="dark"] .theme-toggle .sun{display:block}html[data-theme="dark"] .theme-toggle .moon{display:none}
+/*DARK:START*/
+html[data-theme="dark"]{color-scheme:dark}
+html[data-theme="dark"] body{background:#0b1322;color:#d3deea}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#101c30;color:#e6eef8;border-color:#2e4160}
+html[data-theme="dark"] ::placeholder{color:#7f93ab}
+html[data-theme="dark"] .btn.sec{background:#152238;color:#e6eef8;border-color:#344560}
+html[data-theme="dark"] .btn.gold{color:#1b1405}
+html[data-theme="dark"] .item,html[data-theme="dark"] td,html[data-theme="dark"] th{border-color:#243350}
+html[data-theme="dark"] body{background:#152238;color:#cad6e4}
+html[data-theme="dark"] .muted{color:#a8bbd1}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{border:1px solid #354250;background:#11171f;color:#cad6e4}
+html[data-theme="dark"] label{color:#e6eef8}
+html[data-theme="dark"] .btn.sec{background:#11171f;border:1px solid #354250}
+html[data-theme="dark"] .drawer .ghost{color:#e6eef8}
+html[data-theme="dark"] .lcard{background:#11171f}
+html[data-theme="dark"] .lcard .brand{color:#e6eef8}
+html[data-theme="dark"] .lcard h1{color:#e6eef8}
+html[data-theme="dark"] .main h1{color:#e6eef8}
+html[data-theme="dark"] .stat{background:#11171f;box-shadow:0 1px 6px rgba(0,0,0,.40)}
+html[data-theme="dark"] .stat b{color:#e6eef8}
+html[data-theme="dark"] .stat span{color:#a8bbd1}
+html[data-theme="dark"] .panel{background:#11171f;box-shadow:0 1px 6px rgba(0,0,0,.40)}
+html[data-theme="dark"] .panel h2{color:#e6eef8}
+html[data-theme="dark"] th{color:#a8bbd1;border-bottom:2px solid #2a3a52}
+html[data-theme="dark"] td{border-bottom:1px solid #2a3a52}
+html[data-theme="dark"] tr.row:hover{background:#131a24}
+html[data-theme="dark"] .st{background:#171e27;color:#e6eef8}
+html[data-theme="dark"] .st.g{background:#152a1f;color:#bee0cf}
+html[data-theme="dark"] .st.r{background:#271614;color:#ea7870}
+html[data-theme="dark"] .st.a{background:#2a2416;color:#ffc95c}
+html[data-theme="dark"] .st.b{background:#151e29;color:#78aae3}
+html[data-theme="dark"] .dpanel{background:#152238}
+html[data-theme="dark"] .dbar{background:#11171f;border-bottom:1px solid #303e4e}
+html[data-theme="dark"] .kv dt{color:#a8bbd1}
+html[data-theme="dark"] .item{border-bottom:1px solid #2a3a52}
+html[data-theme="dark"] .item small{color:#a8bbd1}
+html[data-theme="dark"] .cmp th:first-child,html[data-theme="dark"] .cmp td:first-child{background:#11171f}
+html[data-theme="dark"] .linkbtn{color:#a8bbd1}
+html[data-theme="dark"] .btn.gold{box-shadow:0 4px 14px rgba(0,0,0,.40)}
+html[data-theme="dark"] .panel{border:1px solid #2e3c4c;box-shadow:0 2px 8px rgba(0,0,0,.40)}
+html[data-theme="dark"] .top{box-shadow:0 6px 22px rgba(0,0,0,.40)}
+@media(max-width:700px){html[data-theme="dark"] .rt tr{border:1px solid #2e3d4d;background:#11171f}
+html[data-theme="dark"] .rt td::before{color:#a8bbd1}}
+/*DARK:END*/
